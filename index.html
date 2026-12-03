@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="植物大战僵尸" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>植物大战僵尸 · 网页单机版</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="./apple-touch-icon.png" />
+    <style>
+      html, body {
+        margin: 0; padding: 0; width: 100%; height: 100%;
+        background: #111; overflow: hidden;
+        position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+        overscroll-behavior: none;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body { display: flex; align-items: center; justify-content: center; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+      canvas { display: block; touch-action: none; user-select: none; -webkit-user-select: none; }
+      #modal-root { position: fixed; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; }
+      .modal-mask { position: fixed; top: 0; right: 0; bottom: 0; left: 0; background: rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center; pointer-events: auto; }
+      .modal-box { background: linear-gradient(#5b3d1e, #3d2812); border: 4px solid #c9a05a; border-radius: 14px; padding: 24px 28px; color: #fff3c9; min-width: 300px; max-width: 86vw; box-sizing: border-box; box-shadow: 0 10px 40px rgba(0,0,0,.6); }
+      .modal-box h3 { margin: 0 0 14px; font-size: 22px; text-align: center; }
+      .modal-box input { width: 100%; box-sizing: border-box; font-size: 18px; padding: 8px 10px; border-radius: 6px; border: 2px solid #c9a05a; background: #fff8e0; color: #3d2812; outline: none; -webkit-user-select: text; user-select: text; }
+      .modal-actions { display: flex; justify-content: center; margin-top: 18px; }
+      .modal-actions button { font-size: 17px; padding: 8px 22px; margin: 0 6px; border-radius: 8px; border: 2px solid #2d5a12; background: linear-gradient(#8fd14f, #4c9a1f); color: #fff; cursor: pointer; font-weight: bold; text-shadow: 0 1px 2px #000; }
+      .modal-actions button.secondary { background: linear-gradient(#b9a37c, #7d6a48); border-color: #4d3f26; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="modal-root"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
